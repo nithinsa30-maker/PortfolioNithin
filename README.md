@@ -1,5 +1,7 @@
 # Nithin SA · Liquid Glass Pro V12.0
 
+This checkout ships the prebuilt portfolio in `dist/`. Netlify serves that folder directly, with no npm build step. The original React/Vite source and the contact function are not included; the source and setup instructions below apply only to a full source checkout.
+
 A prerendered engineering portfolio with a Netlify contact function for [www.nithinsa.in](https://www.nithinsa.in/). React renders the full document during the Vite build. The browser loads CSS, local variable fonts, responsive images and a small module for navigation and scroll reveals. A separate viewer module loads only on pages with previews.
 
 Each section is an independent anchor inside `main`. Content starts visible. `src/reveals.ts` uses Intersection Observer to trigger a single appearance per element. `src/styles/motion.css` defines the timing, smooth navigation and pointer-specific feedback. Reduced motion turns off the transitions, animations and smooth scrolling.
